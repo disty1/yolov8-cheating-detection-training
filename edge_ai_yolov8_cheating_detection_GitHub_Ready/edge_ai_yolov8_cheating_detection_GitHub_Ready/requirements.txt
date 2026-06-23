@@ -1,0 +1,12 @@
+# Python dependencies for notebook / Jetson experiments
+# Android dependencies are managed by Gradle inside 04_android_tflite_app.
+ultralytics>=8.0.0
+opencv-python
+numpy
+pandas
+matplotlib
+PyYAML
+torch
+torchvision
+onnx
+onnxruntime

@@ -1,0 +1,8 @@
+ultralytics>=8.4.0
+torch
+torchvision
+opencv-python
+matplotlib
+pandas
+pyyaml
+numpy

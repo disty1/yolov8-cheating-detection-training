@@ -1,0 +1,7 @@
+ultralytics
+numpy
+pillow
+opencv-python
+onnx
+onnxruntime
+jupyter

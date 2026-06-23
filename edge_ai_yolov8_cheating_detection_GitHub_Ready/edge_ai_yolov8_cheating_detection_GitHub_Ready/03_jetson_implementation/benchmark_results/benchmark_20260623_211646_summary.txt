@@ -1,0 +1,18 @@
+BENCHMARK SUMMARY — 20260623_211646
+============================================================
+
+Config: imgsz=640, runs=50, warmup=5
+
+Metrik                    PT              ONNX           
+-------------------------------------------------------
+file_size_mb              6.48            3.52           
+memory_used_mb            14.33           1.01           
+latency_mean_ms           854.68          81.05          
+latency_p50_ms            853.04          78.75          
+latency_p95_ms            869.9           90.61          
+latency_p99_ms            883.54          108.88         
+fps_mean                  1.17            12.34          
+
+Speedup  : 10.545x
+Size Red : 1.841x
+FPS Gain : +11.17
